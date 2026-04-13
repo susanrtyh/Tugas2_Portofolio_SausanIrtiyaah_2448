@@ -1,0 +1,38 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #fff9db 60%, #eef4ff 100%);
+}
+
+/* HERO */
+.hero {
+    background-color: #e8f0ff;
+    padding: 80px 20px;
+    border-radius: 0 0 50px 50px;
+}
+
+/* FOTO */
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #ffc107;
+    object-fit: cover;
+}
+
+/* CARD */
+.card {
+    border-radius: 15px;
+}
+
+/* TABLE */
+table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* LIST */
+.list-group-item {
+    border-radius: 10px !important;
+    margin-bottom: 8px;
+}
